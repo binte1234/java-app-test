@@ -10,6 +10,5 @@ repositories {
     mavenCentral()
 }
 
-application {
-    mainClass = 'com.example.App'
-}
+mainClassName = 'com.example.App'
+
